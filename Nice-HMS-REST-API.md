@@ -4,5 +4,16 @@ With Nice HMS REST API you can manage your home automation system. You can obtai
 Nice HMS REST API has predictable resource-oriented URLs. All resources are encoded as JSON objects. The responses are returned in JSON with UTF8 encoding.
 
 
+# Rooms
+<table>
+<tr>
+<th> Element </th>
+<th> Element </th>
+<th> Element </th>
+</tr>
+
+ </table>
+
+
 
 
